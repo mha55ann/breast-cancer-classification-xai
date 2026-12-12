@@ -1,5 +1,7 @@
-numpy
-pandas
-matplotlib
-scikit-learn
+# Core versions recorded in the completed Colab run (Python 3.13)
+numpy==2.4.6
+pandas==2.2.3
+matplotlib==3.10.0
+scikit-learn==1.6.1
+# SHAP was executed, but its version was not recorded.
 shap
